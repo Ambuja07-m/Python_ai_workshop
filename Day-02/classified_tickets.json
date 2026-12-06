@@ -1,0 +1,42 @@
+[
+    {
+        "ticket_id": 1,
+        "message": "My payment was deducted but my order was not confirmed.",
+        "category": "Payment",
+        "priority": "High",
+        "support_team": "Billing",
+        "explanation": "The customer was charged for an order that failed to confirm, indicating a discrepancy between the payment gateway and the order processing system."
+    },
+    {
+        "ticket_id": 2,
+        "message": "I cannot login to my account. It says incorrect password.",
+        "category": "Account",
+        "priority": "High",
+        "support_team": "Account Support",
+        "explanation": "The customer is unable to access their account due to login and password issues."
+    },
+    {
+        "ticket_id": 3,
+        "message": "The application crashes whenever I open it.",
+        "category": "Technical",
+        "priority": "High",
+        "support_team": "Technical",
+        "explanation": "The customer is experiencing a critical application crash upon opening, which prevents them from using the service."
+    },
+    {
+        "ticket_id": 4,
+        "message": "I want to know how to change my email address.",
+        "category": "Account",
+        "priority": "Low",
+        "support_team": "Account Support",
+        "explanation": "The customer is asking for instructions on how to update their account email address."
+    },
+    {
+        "ticket_id": 5,
+        "message": "My refund has not arrived even after 10 days.",
+        "category": "Refund",
+        "priority": "High",
+        "support_team": "Billing",
+        "explanation": "The customer is inquiring about a delayed refund that has exceeded the expected timeframe, requiring billing department intervention."
+    }
+]
