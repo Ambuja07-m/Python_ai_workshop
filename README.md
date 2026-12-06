@@ -1,1 +1,1 @@
-# Python_ai_workshop
+# Python-and-AI
