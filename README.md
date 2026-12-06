@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Python Learning Journey
 
@@ -203,3 +204,6 @@ Never upload API keys to GitHub.
 
 
 
+=======
+# Python-and-AI
+>>>>>>> 3d9490be33c018e89d0d0857112b67e63b85846e
